@@ -1,0 +1,47 @@
+{
+  "name": "geo-ai-visibility-auditor",
+  "version": "1.0.0",
+  "type": "module",
+  "mcpName": "io.github.any1tan/geo-ai-visibility-auditor",
+  "description": "Zero-dependency GEO (Generative Engine Optimization) & AI-Search Visibility Auditor — audits robots.txt AI crawler rules (OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot, Google-Extended), validates & generates /llms.txt, inspects Schema.org Offer/FAQPage/SoftwareApplication JSON-LD, and scores BLUF fact-table density via CLI, stdio MCP Server, and Chrome/Firefox MV3 Extension.",
+  "license": "MIT",
+  "homepage": "https://mcp.any1tan.com/?ref=geo_mcp",
+  "bin": {
+    "geo-ai-visibility-auditor": "./bin/geo-audit-mcp.mjs",
+    "geo-audit-mcp": "./bin/geo-audit-mcp.mjs",
+    "geo-audit-cli": "./bin/geo-audit-cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "files": [
+    "bin/",
+    "src/",
+    "extension/",
+    ".well-known/",
+    "server.json",
+    "glama.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "node bin/geo-audit-mcp.mjs"
+  },
+  "keywords": [
+    "geo",
+    "generative-engine-optimization",
+    "llms-txt",
+    "ai-seo",
+    "oai-searchbot",
+    "perplexitybot",
+    "claudebot",
+    "json-ld",
+    "mcp",
+    "mcp-server",
+    "chrome-extension",
+    "mv3"
+  ]
+}

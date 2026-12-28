@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GEO &amp; AI-Search Auditor</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="desk">
+    <header class="topbar">
+      <div>
+        <span class="eyebrow">AI CITATION READINESS</span>
+        <h1 id="pageHost">Inspecting active tab…</h1>
+      </div>
+      <span id="tierBadge" class="badge">FREE</span>
+    </header>
+
+    <section class="hero-stage" aria-label="GEO Score Dial">
+      <div class="dial-plinth">
+        <div class="score-ring" id="scoreRing">
+          <span class="score-num" id="scoreValue">0</span>
+          <span class="score-grade" id="gradeText">SCAN</span>
+        </div>
+      </div>
+      <div class="pillar-list">
+        <div class="pillar">
+          <div class="pillar-row"><span>AI Retrieval Bots</span><strong id="pCrawlers">0/30</strong></div>
+          <div class="meter"><span id="barCrawlers"></span></div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-row"><span>/llms.txt Manifest</span><strong id="pLlms">0/25</strong></div>
+          <div class="meter"><span id="barLlms"></span></div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-row"><span>Entity &amp; Offer Schema</span><strong id="pSchema">0/25</strong></div>
+          <div class="meter"><span id="barSchema"></span></div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-row"><span>BLUF &amp; Fact Tables</span><strong id="pBluf">0/20</strong></div>
+          <div class="meter"><span id="barBluf"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="primary-actions">
+      <button type="button" id="btnCopyLlms" class="tactile-btn primary">Copy Starter /llms.txt</button>
+      <button type="button" id="btnCopySchema" class="tactile-btn secondary">Copy Offer JSON-LD</button>
+    </section>
+
+    <section class="fixes-card">
+      <h2>Top Citation Gaps</h2>
+      <ul id="fixesList" class="fixes-list">
+        <li>Click any http/https tab to evaluate ChatGPT, Perplexity &amp; Claude visibility.</li>
+      </ul>
+    </section>
+
+    <details class="pro-drawer" id="proDrawer">
+      <summary>Agency White-Label Report &amp; Bot Matrix</summary>
+      <div class="drawer-inner">
+        <div id="botPills" class="bot-pills"></div>
+        <div class="pro-actions">
+          <button type="button" id="btnExportReport" class="tactile-btn accent">Export Client Audit (.md)</button>
+          <a id="upgradeLink" href="https://mcp.any1tan.com/?ref=geo_mv3_pro" target="_blank" rel="noopener" class="upgrade-cta">Get Agency Pro Key ($19)</a>
+        </div>
+        <div class="license-row">
+          <input type="text" id="licenseInput" placeholder="Paste GEO1.xxx Pro key" autocomplete="off">
+          <button type="button" id="btnActivateKey" class="tactile-btn small">Unlock</button>
+        </div>
+        <p id="statusMsg" class="status-msg" role="status"></p>
+      </div>
+    </details>
+  </main>
+  <script type="module" src="popup.mjs"></script>
+</body>
+</html>

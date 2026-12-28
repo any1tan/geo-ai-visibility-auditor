@@ -1,0 +1,7 @@
+{
+  "name": "geo-ai-visibility-auditor",
+  "version": "1.0.0",
+  "description": "Deterministic GEO & AI-Search citation auditor (robots.txt AI crawlers, /llms.txt validator & generator, Schema.org Offer/FAQPage JSON-LD, BLUF fact-table density).",
+  "transport": "stdio",
+  "homepage": "https://mcp.any1tan.com/?ref=geo_server_card"
+}

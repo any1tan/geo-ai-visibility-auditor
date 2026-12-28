@@ -1,0 +1,32 @@
+{
+  "work_id": "geo-ai-visibility-auditor-20261226",
+  "title": "GEO & AI-Search Visibility Auditor (MV3 Browser Extension + Node CLI + stdio MCP Server)",
+  "created_at_cst": "2026-12-26T08:50:00+08:00",
+  "status": "verified",
+  "spend_usd": 0.0,
+  "tracks": [
+    "TRACK_D_BROWSER_EXTENSION",
+    "TRACK_E_AGENT_MCP_CLI"
+  ],
+  "deliverables": {
+    "core_engine": "02-delivery/geo-ai-visibility-auditor-20261226/src/geo-audit-core.mjs",
+    "ecdsa_license_verifier": "02-delivery/geo-ai-visibility-auditor-20261226/src/license-ecdsa.mjs",
+    "cli": "02-delivery/geo-ai-visibility-auditor-20261226/bin/geo-audit-cli.mjs",
+    "mcp_server": "02-delivery/geo-ai-visibility-auditor-20261226/bin/geo-audit-mcp.mjs",
+    "mv3_chrome_zip": "02-delivery/geo-ai-visibility-auditor-20261226/dist/geo-ai-visibility-auditor-mv3-v1.0.0.zip",
+    "firefox_amo_xpi": "02-delivery/geo-ai-visibility-auditor-20261226/dist/geo-ai-visibility-auditor-firefox-v1.0.0.xpi"
+  },
+  "verification": {
+    "test_runner": "node --test tests/geo-auditor.test.mjs",
+    "tests_passed": 6,
+    "tests_failed": 0
+  },
+  "publication_disposition": {
+    "state": "non_web_artifact",
+    "reason": "Self-contained CLI/MCP package and MV3 zip/xpi verified locally; Chrome Web Store & Firefox AMO uploads gated on owner C-tier Passkey/Turnstile session (Ego spaces 361/338).",
+    "evidence": [
+      "02-delivery/geo-ai-visibility-auditor-20261226/package.json",
+      "02-delivery/geo-ai-visibility-auditor-20261226/dist/geo-ai-visibility-auditor-mv3-v1.0.0.zip"
+    ]
+  }
+}
