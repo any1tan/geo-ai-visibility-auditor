@@ -2,14 +2,21 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.any1tan/geo-ai-visibility-auditor",
   "title": "GEO & AI-Search Visibility Auditor (robots.txt + llms.txt + JSON-LD)",
-  "description": "Audit any URL or local HTML for ChatGPT/Perplexity/Claude/AI-Overview citation readiness, AI crawler access, /llms.txt compliance, and Schema.org Offer/FAQPage JSON-LD, plus auto-generate /llms.txt.",
+  "description": "Audit robots.txt AI crawlers, /llms.txt manifests, Offer/FAQ JSON-LD, and GEO citation readiness.",
   "version": "1.0.0",
   "websiteUrl": "https://mcp.any1tan.com/?ref=geo_mcp",
+  "repository": {
+    "url": "https://github.com/any1tan/geo-ai-visibility-auditor",
+    "source": "github",
+    "id": "1514493266"
+  },
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "geo-ai-visibility-auditor",
+      "registryBaseUrl": "https://github.com",
+      "identifier": "github:any1tan/geo-ai-visibility-auditor",
       "version": "1.0.0",
+      "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
       }

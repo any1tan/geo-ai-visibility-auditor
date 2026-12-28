@@ -6,6 +6,13 @@
   "description": "Zero-dependency GEO (Generative Engine Optimization) & AI-Search Visibility Auditor — audits robots.txt AI crawler rules (OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot, Google-Extended), validates & generates /llms.txt, inspects Schema.org Offer/FAQPage/SoftwareApplication JSON-LD, and scores BLUF fact-table density via CLI, stdio MCP Server, and Chrome/Firefox MV3 Extension.",
   "license": "MIT",
   "homepage": "https://mcp.any1tan.com/?ref=geo_mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/any1tan/geo-ai-visibility-auditor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/any1tan/geo-ai-visibility-auditor/issues"
+  },
   "bin": {
     "geo-ai-visibility-auditor": "./bin/geo-audit-mcp.mjs",
     "geo-audit-mcp": "./bin/geo-audit-mcp.mjs",
