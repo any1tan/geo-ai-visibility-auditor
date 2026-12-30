@@ -41,3 +41,12 @@ node bin/geo-audit-cli.mjs --url https://mt940viewer.com --emit-llms-txt
 
 - **Free Open-Core**: Unlimited single-page CLI, MCP agent calls, MV3 popup audits, and 1-click `/llms.txt` + `Offer` JSON-LD generation.
 - **Agency Pro ($19 one-time)**: Multi-domain batch crawl & white-label Markdown/PDF client deliverables at [mcp.any1tan.com](https://mcp.any1tan.com/?ref=github_oss).
+
+## Privacy Policy
+
+GEO & AI-Search Visibility Auditor operates 100% locally inside your browser, CLI, or local MCP runtime:
+
+- **No Personal Data Collected**: We do not collect, transmit, store, or sell browsing history, page contents, credentials, IP addresses, or usage telemetry.
+- **On-Demand Active Tab Inspection Only**: The browser extension reads the active tab's DOM, `/robots.txt`, and `/llms.txt` strictly when you click the extension icon to run an audit.
+- **Local Storage Only**: `chrome.storage.local` / `browser.storage.local` stores only your last local audit snapshot and optional offline ECDSA P-256 license key on-device.
+- **Contact**: For privacy inquiries, email `support@any1tan.com`.
