@@ -5,6 +5,16 @@ Zero-dependency **Generative Engine Optimization (GEO) & AI-Search Citation Read
 2. **Stateless `stdio` MCP Server (`geo-audit-mcp`)** for Claude Desktop, Cursor, Antigravity, Smithery, and Glama agents.
 3. **Chrome & Firefox MV3 Browser Extension (`extension/` & `dist/`)** for 1-click on-page inspection, `/llms.txt` generation, and offline ECDSA P-256 Agency Pro client report exports.
 
+## Open-Core (MIT Free) vs. GeoSignal Studio Pro (`$19` One-Time Instant ZIP)
+
+| Edition & Capability | Open-Core MIT (This Repo — `$0`) | [GeoSignal Studio Pro (`$19` One-Time ZIP)](https://ko-fi.com/s/f65b5c8e92) |
+| --- | --- | --- |
+| Single-page 100-point AI citation readiness CLI (`geo-audit-cli`), stateless `stdio` MCP server (`geo-audit-mcp`) & unpacked MV3 inspector | Included (`MIT`) | Included (`MIT`) |
+| Offline Single-File HTML5 GeoSignal Studio (`connect-src 'none'`, RFC 9309 12-crawler search-vs-training matrix, `llmstxt.org` compiler, CSR `#root`/`#app` hydration-trap detector & `Offer`/`FAQPage` JSON-LD client report pack) + Chrome/Firefox MV3 | — | **Included in Instant `.ZIP`** |
+| Checkout & Terms | Free (`npx` / `git clone`) | **[1-Click `$19` Instant Download](https://ko-fi.com/s/f65b5c8e92)** (Card, Apple Pay & PayPal · No Subscription) |
+
+> **Direct `$19` Instant Checkout:** **[Download GeoSignal Studio Pro (`$19` One-Time `.ZIP`)](https://ko-fi.com/s/f65b5c8e92)** — Offline HTML5 AI-Search & `llms.txt` Studio + Chrome/Firefox MV3 · All `$19` bundles: **[ko-fi.com/1tanany/shop](https://ko-fi.com/1tanany/shop)**
+
 ## 100-Point Deterministic Rubric
 
 | Pillar | Weight | Signals Verified |
